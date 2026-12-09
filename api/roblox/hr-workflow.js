@@ -1,6 +1,6 @@
 const crypto = require("crypto");
 
-const GROUP_ID = 188626462;
+const GROUP_ID = 482778748;
 
 const HR_ROLES = [
   "Staffing Department",
